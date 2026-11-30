@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35284889/README.md)
 # IDS/IPS System
 
 Intrusion Detection & Prevention System with ML-based traffic analysis, real-time firewall blocking, and web dashboard.
